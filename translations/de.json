@@ -1,4 +1,7 @@
 {
+  "Spotify Connect": "Spotify Connect",
+  "Spotify Connect Support": "Spotify-Connect-Unterstützung",
+  "Shows Swiftify's librespot state to other Spotify apps. Requires a playback reconnect.": "Zeigt den librespot-Status von Swiftify anderen Spotify-Apps an. Erfordert eine erneute Wiedergabeverbindung.",
   "Connection refused": "Verbindung abgelehnt",
   "Player bar visualizer": "Visualizer in der Player-Leiste",
   "Track list visualizer": "Visualizer in der Titelliste",
